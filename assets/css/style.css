@@ -1,0 +1,90 @@
+@charset "UTF-8";
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1.5;
+  position: relative;
+  z-index: 10;
+  top: 0;
+  left: 0;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  width: 100%;
+  max-width: 1200px;
+  height: 100vh;
+  min-height: 500px;
+  margin: 0;
+  padding: 0;
+  cursor: pointer;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+      -ms-user-select: none;
+          user-select: none;
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+  -webkit-transform: scale(1);
+      -ms-transform: scale(1);
+          transform: scale(1);
+  -webkit-animation: fadeIn 2s ease-in-out infinite alternate;
+          animation: fadeIn 2s ease-in-out infinite alternate;
+  text-align: center;
+  opacity: 0.9;
+  color: white;
+  border-radius: 10px;
+  background-color: #e74c3c;
+}
+
+.title {
+  font-weight: 900;
+  color: black;
+}
+/* -------- Медиа запросы -------- */
+@media (max-width: 1200px) {
+  body {
+    font-size: 15px;
+    max-width: 900px;
+    background-color: green;
+  }
+}
+@media (max-width: 992px) {
+  body {
+    font-size: 14px;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+            flex-direction: row;
+    background-color: darkgreen;
+  }
+}
+@media (max-width: 768px) {
+  body {
+    font-size: 13px;
+    padding: 10px;
+    background-color: blue;
+  }
+}
+@media (max-width: 576px) {
+  body {
+    font-size: 12px;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    text-align: left;
+    background-color: darkslategray;
+  }
+}

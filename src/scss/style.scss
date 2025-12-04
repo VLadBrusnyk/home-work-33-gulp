@@ -1,0 +1,88 @@
+@use 'variables' as *;
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1.5;
+
+  position: relative;
+  z-index: 10;
+  top: 0;
+  left: 0;
+
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1200px;
+  height: 100vh;
+  min-height: 500px;
+  margin: 0;
+  padding: 0;
+
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.3s ease;
+  transform: scale(1);
+  animation: fadeIn 2s ease-in-out infinite alternate;
+
+  text-align: center;
+
+  opacity: 0.9;
+  color: white;
+  border-radius: 10px;
+  background-color: $danger-color;
+}
+
+.title {
+  font-weight: 900;
+  color: black;
+}
+
+@media (max-width: 992px) {
+  body {
+    font-size: 14px;
+
+    flex-direction: row;
+
+    background-color: darkgreen;
+  }
+}
+
+/* -------- Медиа запросы -------- */
+
+@media (max-width: 1200px) {
+  body {
+    font-size: 15px;
+
+    max-width: 900px;
+
+    background-color: green;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 13px;
+
+    padding: 10px;
+
+    background-color: blue;
+  }
+}
+
+@media (max-width: 576px) {
+  body {
+    font-size: 12px;
+
+    flex-direction: column;
+
+    text-align: left;
+
+    background-color: darkslategray;
+  }
+}
